@@ -28,32 +28,32 @@ printed. Most of the components are open source designs.
 ## MGH 3D-printing CAD phantoms for download
 
 - [MGH head
-  phantom](https://phantoms.martinos.org/index.php/MGH_head_1:MGH_head_1)
+  phantom](/md_pages/MGH_head_1:MGH_head_1.md)
 - [MGH "Angel 001" head phantom with realistic
-  B0](https://phantoms.martinos.org/MGH_Angel_001)
+  B0](/md_pages/MGH_Angel_001.md)
 - [MGH "Angel 002" head phantom with realistic B0 (re-fillable brain
-  compartment)](https://phantoms.martinos.org/index.php/MGH_Angel_002)
+  compartment)](/md_pages/MGH_Angel_002.md)
 - [MGH fetal phantom version
-  1](https://phantoms.martinos.org/index.php/MGH_fetal_1:MGH_fetal_1)
+  1](/md_pages/MGH_fetal_1:MGH_fetal_1.md)
 
 ## MGH voxel numerical models for download
 
 - [MGH "Angel 001" voxel head
-  model](https://phantoms.martinos.org/MGH_Angel_001_voxels)
+  model](/md_pages/MGH_Angel_001_voxels.md)
 - [MGH "BoMA" voxel head
-  model](https://phantoms.martinos.org/MGH_BoMA_voxels)
+  model](/md_pages/MGH_BoMA_voxels.md)
 - [MGH "HS1" voxel head + chest model (female, medium
-  size)](https://phantoms.martinos.org/HS1_voxels)
+  size)](/md_pages/HS1_voxels.md)
 - [MGH "HS3" voxel head + chest model (male, large
-  size)](https://phantoms.martinos.org/HS3_voxels)
+  size)](/md_pages/HS3_voxels.md)
 - [MGH "HS4a" voxel head + chest model (female, large
-  size)](https://phantoms.martinos.org/HS4a_voxels)
+  size)](/md_pages/HS4a_voxels.md)
 - [MGH "HS6" voxel head + chest model (male, large
-  size)](https://phantoms.martinos.org/HS6_voxels)
+  size)](/md_pages/HS6_voxels.md)
 - [MGH "DCA" detailed voxel head model (female, medium
-  size)](https://phantoms.martinos.org/DCA_voxels)
+  size)](/md_pages/DCA_voxels.md)
 - [DBS Virtual
-  Population](https://phantoms.martinos.org/DBS_virtual_population)
+  Population](/md_pages/DBS_virtual_population.md)
 
 ## 3D-printed phantoms construction tips
 
