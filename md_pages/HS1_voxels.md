@@ -12,7 +12,7 @@ title="400px|thumb|Segmented &quot;HS1&quot; MGH head + upper chest model">400px
 ### Download files
 
 Download the Matlab file containing the segmented volume and the tissue
-key [here](https://phantoms.martinos.org/images/d/d9/HS1.zip).
+key [here](/wiki_files/HS1.zip).
 
 ### Phantom description
 
