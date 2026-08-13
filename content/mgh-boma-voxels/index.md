@@ -1,11 +1,8 @@
 ---
 title: MGH BoMA voxels
-permalink: /MGH_BoMA_voxels/
 ---
 
-<a href="/wiki_files/Giorgio.jpeg" class="wikilink"
-title="400px|thumb|Segmented &quot;MGH BoMA&quot; head model">400px|thumb|Segmented
-"MGH BoMA" head model</a>
+![Segmented MGH BoMA head model](Giorgio.jpeg)
 
 ### Citation
 
@@ -17,7 +14,7 @@ Med Biol Eng Comput 46:1239–1251.
 ### Download files
 
 Download the Matlab file containing the segmented volume and the tissue
-key [here](https://phantoms.martinos.org/images/d/d0/Giorgio.zip).
+key [here](Giorgio.zip).
 
 ### Phantom description
 

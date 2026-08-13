@@ -1,18 +1,15 @@
 ---
 title: HS4a voxels
-permalink: /HS4a_voxels/
 ---
 
-<a href="/wiki_files/HS4a.jpeg" class="wikilink"
-title="400px|thumb|Segmented &quot;HS4a&quot; MGH head + upper chest model">400px|thumb|Segmented
-"HS4a" MGH head + upper chest model</a>
+![Segmented HS4a MGH head and upper-chest model](HS4a.jpeg)
 
 ### Citation
 
 ### Download files
 
 Download the Matlab file containing the segmented volume and the tissue
-key [here](https://phantoms.martinos.org/images/c/c2/HS4a.zip).
+key [here](HS4a.zip).
 
 ### Phantom description
 

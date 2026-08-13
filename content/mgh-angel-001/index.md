@@ -1,21 +1,16 @@
 ---
 title: MGH Angel 001
-permalink: /MGH_Angel_001/
 ---
 
-|  |  |
-|----|----|
-| <a href="/wiki_files/Angell001_skull_front.png" class="wikilink"
-title="200px | thumb | right">200px | thumb | right</a> | <a href="/wiki_files/Angell001_skull_back.png" class="wikilink"
-title="200px | thumb | right">200px | thumb | right</a> |
+| Front | Back |
+| --- | --- |
+| ![Front half of the skull](Angell001_skull_front.png) | ![Back half of the skull](Angell001_skull_back.png) |
 
 Front and back halves of the skull part
 
-|  |  |
-|----|----|
-| <a href="/wiki_files/Angell001_outer_front.png" class="wikilink"
-title="200px | thumb | right">200px | thumb | right</a> | <a href="/wiki_files/Angell001_outer_back.png" class="wikilink"
-title="200px | thumb | right">200px | thumb | right</a> |
+| Front | Back |
+| --- | --- |
+| ![Front half of the outer compartment](Angell001_outer_front.png) | ![Back half of the outer compartment](Angell001_outer_back.png) |
 
 Front and back halves of the outer compartment
 
@@ -32,7 +27,7 @@ Magnetic resonance imaging, DOI: 10.1002/mrm.25902.
 ### Download files
 
 Download the latest version of the STL and Inventor files
-[here](https://phantoms.martinos.org/images/d/de/Stl_and_inventor_files.zip).
+[here](https://github.com/mr-pig-wiki/phantom-wiki/releases/download/legacy-wiki-assets-v1/STL_and_Inventor_files.zip).
 
 ### Phantom description
 
@@ -81,8 +76,4 @@ To seal a hole with seran wrap, follow these instructions:
 Note that this must be performed before waterproofing of the outer
 surface of the skull using the rubber spray.
 
-<a href="/wiki_files/Angel_001_field_maps.png" class="wikilink"
-title="400px|thumb|Left: Sagittal GRE 7 Tesla image of the phantom showing the characteristic dielectric resonance intensity peak inside the brain. Right: Transverse B0 map showing a large frontal lobe hotspot around 200 Hz">400px|thumb|Left:
-Sagittal GRE 7 Tesla image of the phantom showing the characteristic
-dielectric resonance intensity peak inside the brain. Right: Transverse
-B0 map showing a large frontal lobe hotspot around 200 Hz</a>
+![Left: sagittal GRE 7 Tesla image showing the characteristic dielectric resonance intensity peak. Right: transverse B0 map showing a frontal-lobe hotspot around 200 Hz.](Angel_001_field_maps.png)

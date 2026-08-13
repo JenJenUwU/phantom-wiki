@@ -1,10 +1,8 @@
 ---
-title: MGH head 1:MGH head 1
-permalink: /MGH_head_1:MGH_head_1/
+title: MGH head 1
 ---
 
-<a href="/wiki_files/Giorgio_phant.jpg" class="wikilink"
-title="200px|thumb|right|">200px|thumb|right|</a>
+![CAD model of the MGH head 1 phantom](../Giorgio_phant.jpg)
 
 ### Citation
 
@@ -15,7 +13,7 @@ Medicine 73(1):442–450
 
 ### Download files
 
-Click [here](https://phantoms.martinos.org/images/3/36/MGH_head_1.zip)
+Click [here](https://github.com/mr-pig-wiki/phantom-wiki/releases/download/legacy-wiki-assets-v1/MGH_head_1.zip)
 to download the CAD model.
 
 ### Phantom description
@@ -33,5 +31,4 @@ material with similar electrical properties.
 
 The sealing flange uses an o-ring.
 
-<a href="/wiki_files/Phantom_figure_CT_MR.png" class="wikilink"
-title="400px|thumb|right|">400px|thumb|right|</a>
+![CT and MR images of the phantom](Phantom_figure_CT_MR.png)

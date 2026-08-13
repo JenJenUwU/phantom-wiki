@@ -1,13 +1,10 @@
 ---
-title: Main Page
-permalink: /Main_Page/
+title: Martinos Center Anthropomorphic Phantoms
 ---
 
 ## A.A. Martinos Center / Wald group anthropomorphic phantom builder's Wiki
 
-<a href="/wiki_files/Giorgio_phant.jpg" class="wikilink"
-title="200px|thumb|right|CAD model of the &quot;MGH head 1&quot; phantom">200px|thumb|right|CAD
-model of the "MGH head 1" phantom</a>
+![CAD model of the MGH head 1 phantom](Giorgio_phant.jpg)
 
 This Wiki is a resource for people interested in constructing
 anthropomorphic MRI phantoms developed by [Larry Wald's
@@ -27,39 +24,34 @@ printed. Most of the components are open source designs.
 
 ## MGH 3D-printing CAD phantoms for download
 
-- [MGH head
-  phantom](/md_pages/MGH_head_1:MGH_head_1.md)
+- [MGH head phantom](mgh-head-1/)
 - [MGH "Angel 001" head phantom with realistic
-  B0](/md_pages/MGH_Angel_001.md)
+  B0](mgh-angel-001/)
 - [MGH "Angel 002" head phantom with realistic B0 (re-fillable brain
-  compartment)](/md_pages/MGH_Angel_002.md)
-- [MGH fetal phantom version
-  1](/md_pages/MGH_fetal_1:MGH_fetal_1.md)
+  compartment)](mgh-angel-002/)
+- [MGH fetal phantom version 1](mgh-fetal-1/)
 
 ## MGH voxel numerical models for download
 
 - [MGH "Angel 001" voxel head
-  model](/md_pages/MGH_Angel_001_voxels.md)
+  model](mgh-angel-001-voxels/)
 - [MGH "BoMA" voxel head
-  model](/md_pages/MGH_BoMA_voxels.md)
+  model](mgh-boma-voxels/)
 - [MGH "HS1" voxel head + chest model (female, medium
-  size)](/md_pages/HS1_voxels.md)
+  size)](hs1-voxels/)
 - [MGH "HS3" voxel head + chest model (male, large
-  size)](/md_pages/HS3_voxels.md)
+  size)](hs3-voxels/)
 - [MGH "HS4a" voxel head + chest model (female, large
-  size)](/md_pages/HS4a_voxels.md)
+  size)](hs4a-voxels/)
 - [MGH "HS6" voxel head + chest model (male, large
-  size)](/md_pages/HS6_voxels.md)
+  size)](hs6-voxels/)
 - [MGH "DCA" detailed voxel head model (female, medium
-  size)](/md_pages/DCA_voxels.md)
-- [DBS Virtual
-  Population](/md_pages/DBS_virtual_population.md)
+  size)](dca-voxels/)
+- [DBS Virtual Population](dbs-virtual-population/)
 
 ## 3D-printed phantoms construction tips
 
-<a href="/wiki_files/Rubber_spray.jpg" class="wikilink"
-title="200px|right|thumb|Red rubber spray used to waterproof 3D printed plastic parts">200px|right|thumb|Red
-rubber spray used to waterproof 3D printed plastic parts</a>
+![Red rubber spray used to waterproof 3D-printed plastic parts](Rubber_spray.jpg)
 
 This section contains general instructions for making 3D printed
 phantoms. More detailed/specific instructions may be available on the
@@ -135,10 +127,7 @@ fill the compartment before assembling the outer compartment!
 
 ### Filling
 
-<a href="/wiki_files/Cond_vs_NaCl.JPG" class="wikilink"
-title="300px|right|thumb|Linear relationship between NaCl concentration and the conductivity as determined using a dielectric probe">300px|right|thumb|Linear
-relationship between NaCl concentration and the conductivity as
-determined using a dielectric probe</a>
+![Linear relationship between NaCl concentration and conductivity](Cond_vs_NaCl.JPG)
 
 The final step consists in filling the various compartments with
 tissue-mimicking gel. We use the following mixture (all concentrations
@@ -186,24 +175,9 @@ Finally, seal the compartment using hot glue.
 
 ## References
 
-\[<http://www.ncbi.nlm.nih.gov/pubmed/17659546> Design, Construction and
-Evaluation of an Anthropomorphic Head Phantom With Realistic
-Susceptibility Artifacts
-
-\[<http://www.ncbi.nlm.nih.gov/pubmed/3821466> New Polyvinyl Alcohol Gel
-Material for MRI Phantoms
-
-\[<http://www.ncbi.nlm.nih.gov/pubmed/16148391> Tissue-mimicking phantom
-materials for narrowband and ultrawideband microwave applications
-
-\[<http://www.ncbi.nlm.nih.gov/pubmed/22396226> A Novel MRI-Compatible
-Brain Ventricle Phantom for Validation of Segmentation and Volumetry
-Methods
-
-\[<http://www.ncbi.nlm.nih.gov/pubmed/21866208> Heterogeneous
-Anthropomorphic Phantoms With Realistic Dielectric Properties For
-Microwave Breast Imaging Experiments
-
-\[<http://www.ncbi.nlm.nih.gov/pubmed/22225325> An anthropomorphic
-polyvinyl alcohol brain phantom based on Colin27 for use in multimodal
-imaging
+- [Design, Construction and Evaluation of an Anthropomorphic Head Phantom With Realistic Susceptibility Artifacts](https://pubmed.ncbi.nlm.nih.gov/17659546/)
+- [New Polyvinyl Alcohol Gel Material for MRI Phantoms](https://pubmed.ncbi.nlm.nih.gov/3821466/)
+- [Tissue-mimicking phantom materials for narrowband and ultrawideband microwave applications](https://pubmed.ncbi.nlm.nih.gov/16148391/)
+- [A Novel MRI-Compatible Brain Ventricle Phantom for Validation of Segmentation and Volumetry Methods](https://pubmed.ncbi.nlm.nih.gov/22396226/)
+- [Heterogeneous Anthropomorphic Phantoms With Realistic Dielectric Properties For Microwave Breast Imaging Experiments](https://pubmed.ncbi.nlm.nih.gov/21866208/)
+- [An anthropomorphic polyvinyl alcohol brain phantom based on Colin27 for use in multimodal imaging](https://pubmed.ncbi.nlm.nih.gov/22225325/)

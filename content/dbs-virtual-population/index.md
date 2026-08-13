@@ -1,18 +1,10 @@
 ---
 title: DBS virtual population
-permalink: /DBS_virtual_population/
 ---
 
-<a href="/wiki_files/MonolateralDBSModels.JPG" class="wikilink"
-title="400px|thumb|The Janis, Kurt and Michael models (fake names) are implanted monolaterally">400px|thumb|The
-Janis, Kurt and Michael models (fake names) are implanted
-monolaterally</a>
+![The Janis, Kurt and Michael models (fake names) are implanted monolaterally](MonolateralDBSModels.JPG)
 
-<a href="/wiki_files/BilateralDBSModels.JPG" class="wikilink"
-title="400px|thumb|The Freddie and Angus models are implanted bilaterally. Note that Angus, in addition to his two functional DBS leads has two abandoned bilateral leads.">400px|thumb|The
-Freddie and Angus models are implanted bilaterally. Note that Angus, in
-addition to his two functional DBS leads has two abandoned bilateral
-leads.</a>
+![The Freddie and Angus models are implanted bilaterally](BilateralDBSModels.JPG)
 
 ### Citation
 
