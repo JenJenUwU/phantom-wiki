@@ -7,10 +7,10 @@ The public site mounts the `content/` directory at `/phantoms/`. The original
 MediaWiki extraction and migration utilities remain preserved on the archive
 branch.
 
-Small images and downloads live in the relevant Hugo page bundle. Larger
-downloads are published in the `legacy-wiki-assets-v1` GitHub Release; the
-checksums and provenance notes are recorded in
-[`release-assets/legacy-wiki-assets-v1.md`](release-assets/legacy-wiki-assets-v1.md).
+Small images and lightweight attachments live in the relevant Hugo page
+bundle. Large CAD, model, and dataset downloads remain in storage managed by
+the responsible PI or project owner, such as Dropbox or OneDrive. The wiki
+links to those authoritative external files rather than republishing copies.
 
 ## Editing a page
 

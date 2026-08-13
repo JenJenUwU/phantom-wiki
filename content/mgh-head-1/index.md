@@ -13,8 +13,9 @@ Medicine 73(1):442–450
 
 ### Download files
 
-Click [here](https://github.com/mr-pig-wiki/phantom-wiki/releases/download/legacy-wiki-assets-v1/MGH_head_1.zip)
-to download the CAD model.
+The CAD model is not currently linked. The responsible PI or project owner
+should add the authoritative Dropbox, OneDrive, or institutional-storage link
+here.
 
 ### Phantom description
 

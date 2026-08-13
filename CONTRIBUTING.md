@@ -23,9 +23,13 @@ Page content goes here.
 
 - Navigation follows the content folder hierarchy and is alphabetical by title.
 - Keep small displayed images and attachments with their page bundle.
-- Store files larger than 10 MB in a GitHub Release and link to the release asset.
-- Record every release asset's byte size, SHA-256 checksum, and provenance in
-  `release-assets/<release-tag>.md`.
+- Do not commit large CAD, model, or dataset downloads to this branch.
+- The responsible PI or project owner maintains large files in an authoritative
+  Dropbox, OneDrive, or equivalent institutional location and adds that link to
+  the relevant page.
+- Clearly label a large download as unavailable when its owner has not supplied
+  a current link. Do not copy an old archive into a new hosting location merely
+  to make the link work.
 - Do not publish an ambiguous archive under the nearest matching page; obtain
   confirmation from a project owner first.
 - Use relative links within this wiki.

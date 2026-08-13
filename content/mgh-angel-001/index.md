@@ -26,8 +26,9 @@ Magnetic resonance imaging, DOI: 10.1002/mrm.25902.
 
 ### Download files
 
-Download the latest version of the STL and Inventor files
-[here](https://github.com/mr-pig-wiki/phantom-wiki/releases/download/legacy-wiki-assets-v1/STL_and_Inventor_files.zip).
+The STL and Inventor files are not currently linked. The responsible PI or
+project owner should add the authoritative Dropbox, OneDrive, or
+institutional-storage link here.
 
 ### Phantom description
 
