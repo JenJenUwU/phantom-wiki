@@ -22,3 +22,22 @@ page has not been confirmed.
 
 The two published ZIP files contain CAD formats (`.skp`, `.stl`, and `.ipt`).
 No executable files were present in their archive listings.
+
+## Maintainer publishing procedure
+
+Run this from a clean checkout of the archive `main` branch before merging the
+Hugo migration:
+
+```bash
+git switch main
+git pull --ff-only
+shasum -a 256 wiki_files/MGH_head_1.zip wiki_files/STL_and_Inventor_files.zip
+gh release create legacy-wiki-assets-v1 \
+  wiki_files/MGH_head_1.zip \
+  wiki_files/STL_and_Inventor_files.zip \
+  --title "Legacy wiki assets v1" \
+  --notes "Verified large downloads migrated from the Martinos Phantom wiki."
+```
+
+Confirm that the printed checksums match this document, then verify both release
+URLs referenced by the Hugo pages before merging.
