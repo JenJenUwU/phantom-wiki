@@ -1,11 +1,8 @@
 ---
 title: DCA voxels
-permalink: /DCA_voxels/
 ---
 
-<a href="/wiki_files/MGH_DCA_head_model.jpg" class="wikilink"
-title="400px|thumb|Segmented &quot;DCA&quot; MGH detailed head model">400px|thumb|Segmented
-"DCA" MGH detailed head model</a>
+![Segmented DCA MGH detailed head model](MGH_DCA_head_model.jpg)
 
 ### Citation
 
@@ -14,8 +11,7 @@ None
 ### Download files
 
 Download the Matlab file containing the segmented volume and the tissue
-key
-[here](https://phantoms.martinos.org/images/7/76/MGH_DCA_head_model.zip).
+key [here](MGH_DCA_head_model.zip).
 
 ### Phantom description
 

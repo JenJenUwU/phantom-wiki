@@ -1,21 +1,16 @@
 ---
 title: MGH Angel 002
-permalink: /MGH_Angel_002/
 ---
 
-|  |  |
-|----|----|
-| <a href="/wiki_files/Angel002_skull_front.png" class="wikilink"
-title="200px | thumb | right">200px | thumb | right</a> | <a href="/wiki_files/Angel002_skull_back.png" class="wikilink"
-title="200px | thumb | right">200px | thumb | right</a> |
+| Front | Back |
+| --- | --- |
+| ![Front half of the skull](Angel002_skull_front.png) | ![Back half of the skull](Angel002_skull_back.png) |
 
 Front and back halves of the skull part
 
-|  |  |
-|----|----|
-| <a href="/wiki_files/Angel002_outer_front.png" class="wikilink"
-title="200px | thumb | right">200px | thumb | right</a> | <a href="/wiki_files/Angel002_outer_back.png" class="wikilink"
-title="200px | thumb | right">200px | thumb | right</a> |
+| Front | Back |
+| --- | --- |
+| ![Front half of the outer compartment](Angel002_outer_front.png) | ![Back half of the outer compartment](Angel002_outer_back.png) |
 
 Front and back halves of the outer compartment
 
@@ -31,13 +26,14 @@ Magnetic resonance imaging, DOI: 10.1002/mrm.25902.
 
 ### Download files
 
-Download the STL and Inventor files for this phantom
-[here](https://phantoms.martinos.org/images/5/57/STL_and_Inventor_files.zip).
+The archived repository does not contain this phantom's STL and Inventor
+package. The similarly named Angel 001 archive is not substituted here because
+the two designs are different.
 
 ### Phantom description
 
 This phantom is similar to the [MGH "Angel 001"
-phantom](https://phantoms.martinos.org/MGH_Angel_001), except that the
+phantom](../mgh-angel-001/), except that the
 parts have been modified so that the filling port of the brain
 compartment extends outside the outer shell. This allows refilling the
 brain compartment as needed. The outer ("muscle") volume is 1610 mL. The
@@ -46,7 +42,7 @@ brain volume is 1160 mL.
 ### Special considerations
 
 Please refer to the [MGH "Angel 001"
-phantom](https://phantoms.martinos.org/MGH_Angel_001) for construction
+phantom](../mgh-angel-001/) for construction
 instructions.
 
 Although the brain filling port extends outside, this will allow you

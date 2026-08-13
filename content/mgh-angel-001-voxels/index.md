@@ -1,11 +1,8 @@
 ---
 title: MGH Angel 001 voxels
-permalink: /MGH_Angel_001_voxels/
 ---
 
-<a href="/wiki_files/Angel001.jpeg" class="wikilink"
-title="400px|thumb|Segmented &quot;Angel 001&quot; MGH head model">400px|thumb|Segmented
-"Angel 001" MGH head model</a>
+![Segmented Angel 001 MGH head model](Angel001.jpeg)
 
 ### Citation
 
@@ -19,8 +16,7 @@ Magnetic Resonance in Medicine. DOI: 10.1002/mrm.25737
 ### Download files
 
 Download the Matlab file containing the segmented volume and the tissue
-key
-[here](https://phantoms.martinos.org/images/2/2f/Angel001_VOXEL.zip).
+key [here](Angel001_VOXEL.zip).
 
 ### Phantom description
 
